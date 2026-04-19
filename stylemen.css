@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #e7e7e7;
+}
+.salchica {
+position:absolute;
+top: 350px;
+left: 420px;
+width: 900px;
+border-radius: 100px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+object-fit: cover;
+}
+.salchica:hover {
+  transform: scale(1.1);
+}
+
+
+/*BARRA LATERAL DERECHA*/
+.layout {
+  display: flex;
+  height: auto;
+}
+
+.sidebar {
+  width: 350px;
+  background: #1e293b;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+}
+.sidebar .inicio{
+    font-size: 25px;
+}
+
+.sidebar .titulo{
+    font-size:25px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+.sidebar h2:hover{
+    color: #38bdf8
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  font-size: 13px;
+}
+.sidebar li:hover {
+  color: #38bdf8
+}
+
+.titulo {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.contacto {
+  margin-top: 30px;
+  font-size: 14px;
+}
+.contacto p:hover {
+    color: #38bdf8
+}
+.preguntasresp:hover {
+ color: #38bdf8
+}
+
+
+/* Contenido */
+.contenido {
+  flex: 1;
+  padding: 40px;
+}
+
+.contenido h1 {
+  margin-bottom: 10px;
+}
+
+.contenido p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+.card:hover{
+  transform: scale(1.1);
+}
+.espacio1 {
+  height: 700px;
+}
+
+
+
+/* Modificacion Texto*/
+.definicionim{
+  width: 500px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+}
+
+.definicionim:hover {
+  transform: scale(1.1);
+}
+.conceptosimg{
+  width: 500px;
+  height: auto;
+  display: flex;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 1250px;
+  left: 800px;
+}
+.conceptosimg:hover {
+  transform: scale(1.1);
+}
+
+.conceptostext{
+  display: flex;
+  gap: 10px;
+  font-size: 16px;
+  padding: 0;
+  flex-direction: column;
+}
+.metologiatext {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  padding: 100px;
+  flex-direction: column;
+}
+.estructuratext {
+   display: flex;
+  gap: 15px;
+  font-size: 14px;
+  padding: 100px;
+  flex-direction: column;
+}
+.etapastext {
+display: flex;
+  gap: 15px;
+  font-size: 14px;
+  padding: 100px;
+  flex-direction: column;
+}
+.etapasimag {
+  width: 550px;
+  height: auto;
+  display: flex;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 1635px;
+  left: 42%;
+}
+.etapasimag:hover {
+  transform: scale(1.1);
+}
+
+.elebasiimg {
+   width: 300px;
+  height: auto;
+  display: flex;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 200px;
+  left: 77%;
+}
+.elebasiimg:hover{
+  scale: calc(1.1);
+}
+.ventadesimag{
+    width: 750px;
+  height: auto;
+  display: flex;
+  border-radius: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 1100px;
+  left: 36%;
+}
+.ventadesimag:hover{
+  scale: calc(1.1);
+}
+.espacio2{
+  height: 450px;
+
+}
+.espacio3{
+  height: 300px;
+}
+.montecarloimg {
+  width: 300px;
+  height: 200px;
+  display: flex;
+  border-radius: 90px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 350px;
+  left: 27%;
+}
+.montecarloimg:hover{
+  scale: calc(1.1);
+}
+.montecarlo1img {
+   width: 300px;
+  height: 200px;
+  display: flex;
+  border-radius: 90px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top: 350px;
+  left: 75%;
+}
+.montecarlo1img:hover{
+  scale: calc(1.1);
+}
+.montecarlo2img {
+    width: 300px;
+  height: 200px;
+  display: flex;
+  border-radius: 90px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.474);
+  position: absolute;
+  top:  350px;
+  left: 51%;
+}
+.montecarlo2img:hover{
+  scale: calc(1.1);
+}

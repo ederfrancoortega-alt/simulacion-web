@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulación Proyecto</title>
+  <link rel="stylesheet" href="stylemen.css">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- MENÚ LATERAL -->
+     
+    <aside class="sidebar">
+      <h2>SDC - 1022  SIMULACION</h2>
+
+      <ul>
+        <li class="inicio" onclick="location.href='menu.html'">Menu Principal</li>
+        <br>
+        <li class="titulo">Unidad 1</li>
+        <p>Introduccion a la simulacion</p>
+        <br>
+        <li onclick="cargar('definicion')">1.1  Definicion e importancia de la simulacion en la ingieneria</li>
+        <li onclick="cargar('conceptos')">1.2  Conceptos basicos de la simulacion</li>
+        <li onclick="cargar('metodologia')">1.3  Metodologia de la simulacion</li>
+        <li onclick="cargar('estructura')">1.4  Estructura y etapas de un estudio de simulacion</li>
+        <li onclick="cargar('etapas')">1.5  Etapas de un proyecto de simulacion</li>
+        <li onclick="cargar('elementos')">1.6  Elementos basicos de un simulador de eventos discretos</li>
+        <li onclick="cargar('ventajas')">1.7  Ventajas y desventajas de la simulacion</li>
+<br>
+<br>
+        <li class="titulo">Unidad 2</li>
+        <p>Numeros pseudoloaleatorios</p>
+        <br>
+        <li onclick="cargar('metodos')">2.1  Metodos de generacion de numeros pseudoloaleatorios</li>
+        <li onclick="cargar('pruebas')">2.2  Pruebas estadisticas</li>
+        <li onclick="cargar('conformidad')">2.2.1  De conformodidad</li>
+        <li onclick="cargar('aleatoriedad')">2.2.2  De aleatoriedad</li>
+        <li onclick="cargar('independencia')">2.2.3  De independencia</li>
+        <li onclick="cargar('montecarlo')">2.3  Metodo de Monte Carlo</li>
+        <li onclick="cargar('caracteristicas')">2.3.1  Caracteristicas</li>
+        <li onclick="cargar('aplicaciones')">2.3.2  Aplicaciones</li>
+        <li onclick="cargar('problemas')">2.3.3  Solucion de problemas</li>
+<br>
+<br>
+
+<div class="preguntasresp">
+<h3 onclick="cargar('preguntasyre')">Preguntas y respuestas</h3>
+</div>
+
+
+      </ul>
+      
+
+
+      <div class="contacto">
+        <p>Eder Jamid Franco Ortega</p>
+        <p>📞 278-115-3921</p>
+        <p>📞 56-3955-0971</p>
+        <p>✉️ ederfrancoortega@gmail.com</p>
+      </div>
+    </aside>
+
+    <main class="contenido" id="contenido">
+      <h1>SIMULACION</h1>
+
+      <p>
+        Simulación es la acción de simular. Este verbo refiere a representar algo, imitando o fingiendo lo que no es. Por ejemplo: “El árbitro consideró que el delantero hizo una simulación y por eso decidió amonestarlo”, “Las autoridades pidieron a los empleados que realizarán una simulación de la votación para analizar si están capacitados”, “El arquitecto presentó una simulación computarizada de lo que sería el edificio”
+      </p>
+
+      <div class="cards">
+        <div class="card">📊 Análisis</div>
+        <div class="card">⚙️ Modelado</div>
+        <div class="card">📈 Resultados</div>
+      </div>
+      <video class="salchica" autoplay muted loop>
+    <source src="Image_movement_loop_202604072049.mp4">
+   </video>
+   <div class="espacio1"></div>
+   <h1>Utilidad de la simulación</h1>
+<p> Definirse a la simulación como la experimentación con un modelo que imita ciertos aspectos de la realidad. Esto permite trabajar en condiciones similares a las reales, pero con variables controladas y en un entorno que se asemeja al real pero que está creado o acondicionado artificialmente.</p>
+
+<p>La idea es que la simulación permita comprobar el comportamiento de una persona, de un objeto o de un sistema en ciertos contextos que, si bien no son idénticos a los reales, ofrecen el mayor parecido posible. Así, es posible corregir fallos antes de que la experiencia, efectivamente, se concrete en el plano de lo real.</p>
+
+<p>Las simulaciones son habituales en el ámbito de la aviación. La formación de los pilotos incluye prácticas en simuladores que presentan todos los mandos de un avión para volar virtualmente en un ambiente simulado. De esta manera, si el piloto comete algún error propio del proceso de aprendizaje, no sufrirá ningún daño ya que todo se trata de una simulación; en cambio, si el error se cometiera en un vuelo real, el avión podría caerse. Lo que ofrece la simulación, en este caso, es un ámbito seguro para la práctica.</p>
+
+<h1>El concepto en el terreno de la industria</h1>
+<p>Dentro de áreas como la ingeniería industrial existe lo que se conoce como simulación de procesos. Se trata de una herramienta muy importante dentro del sector, pues facilita enormemente la realización de proyectos y tareas. ¿Cómo? Gracias a que se encarga de proceder a representar un proceso mediante otro que resulta mucho más sencillo y fácilmente comprensible.</p>
+
+<p>Es decir, mediante este recurso lo que se logra es poder llevar a cabo diseños buenos a la primera y conseguir productos que permiten obtener un mayor beneficio o un coste competitivo en lo que se refiere a su propia fabricación.</p>
+
+<p>La simulación en las finanzas y en el plano electoral
+A nivel económico y financiero, tendríamos que destacar otros tipos de simuladores. Así, por ejemplo, en España existe lo que se conoce como simulador de renta. Se trata de una herramienta que se pone al alcance de los ciudadanos para que puedan llevar a cabo de manera muy rápida y sencilla lo que es su declaración de la renta.</p>
+
+<p>Por otro lado, también hay un sistema de simulación de elecciones. Gracias a él lo que se logra es realizar una aproximación a los resultados que se van a producir en unas elecciones, ya sean locales, regionales, nacionales o europeas, por ejemplo. En España este mecanismo recibe el nombre de simulador electoral.</p>
+   <h1>La simulación en las finanzas y en el plano electoral</h1>
+   <p>A nivel económico y financiero, tendríamos que destacar otros tipos de simuladores. Así, por ejemplo, en España existe lo que se conoce como simulador de renta. Se trata de una herramienta que se pone al alcance de los ciudadanos para que puedan llevar a cabo de manera muy rápida y sencilla lo que es su declaración de la renta.</p>
+<P>Por otro lado, también hay un sistema de simulación de elecciones. Gracias a él lo que se logra es realizar una aproximación a los resultados que se van a producir en unas elecciones, ya sean locales, regionales, nacionales o europeas, por ejemplo. En España este mecanismo recibe el nombre de simulador electoral.</P>
+  </p>
+    </main>
+  
+    <script>
+      function toggle(elemento) {
+  const respuesta = elemento.nextElementSibling;
+  respuesta.style.display = 
+    respuesta.style.display === "block" ? "none" : "block";
+}
+    </script>
+
+  <script>
+
+function cargar(seccion) {
+
+  const contenedor = document.getElementById("contenido");
+
+  if(seccion === "definicion") {
+    contenedor.innerHTML = `
+
+    <img src="importancia simulacio.png" class="definicionim" alt="">
+    
+      <h1>1.1  Definicion e importancia de la simulacion en la ingieneria</h1>
+      <p>
+       La simulación es una técnica numérica para conducir experimentos en una computadora digital. Estos experimentos comprenden ciertos tipos de relaciones matemáticas y lógicas, las cuales son necesarias para describir el comportamiento y la estructura de sistemas complejos del mundo real a través de largos periodos de tiempo.
+<p>
+  <br>
+  <p>
+       Importancia de la simulación en la Ingeniería.
+<P>
+<p>
+• A través de un estudio de simulación, se puede estudiar el efecto de cambios internos y externos del sistema, al hacer alteraciones en el modelo del sistema y observando los efectos de esas alteraciones en el comportamiento del sistema.
+<p>
+  <p>
+• Una observación detallada del sistema que se está simulando puede conducir a un mejor entendimiento del sistema y por consiguiente a sugerir estrategias que mejoren la operación y eficiencia del sistema.
+<p>
+  <p>
+• La simulación de sistemas complejos puede ayudar a entender mejor la operación del sistema, a detectar las variables más importantes que interactúan en el sistema y a entender mejor las interrelaciones entre estas variables.
+<p>
+  <p>
+• La técnica de simulación puede ser utilizada para experimentar con nuevas situaciones, sobre las cuales tiene poca o ninguna información. A través de esta experimentación se puede anticipar mejor a posibles resultados no previstos.
+<p>
+• Cuando nuevos elementos son introducidos en un sistema, la simulación puede ser usada para anticipar cuellos de botella o algún otro problema que puede surgir en el comportamiento del sistema.
+<p>
+  <br>
+ <p>
+Aplicaciones de la Simulación
+<p>
+Las áreas de aplicación de la simulación son muy amplias, numerosas y diversas, basta mencionar sólo algunas de ellas: Análisis del impacto ambiental causado por diversas fuentes Análisis y diseño de sistemas de manufactura. Análisis y diseño de sistemas de comunicaciones. Análisis de grandes equipos de cómputo. Análisis de un departamento dentro de una fábrica. Adiestramiento de operadores. Análisis financiero de sistemas económicos. Evaluación de sistemas tácticos o de defensa militar.
+
+La simulación se utiliza en la etapa de diseño para auxiliar en el logro o mejoramiento de un proceso o diseño o bien a un sistema ya existente para explorar algunas modificaciones.
+      </p>
+    `;
+  }
+
+  if(seccion === "conceptos") {
+    contenedor.innerHTML = `
+      <h1>1.2  Conceptos basicos de la simulacion</h1>
+<div class="conceptostext"> </div>
+<br>
+      <p>
+    <b>SISTEMA</b>
+<p>
+      <p>
+       El sistema en la simulación es el conjunto de elementos que interactúan entre sí con el propósito de cumplir una función específica dentro de un entorno determinado. En otras palabras, es la parte de la realidad que se desea estudiar, analizar o mejorar mediante un modelo. Un sistema no está formado por un solo elemento, sino por varios componentes que se relacionan entre sí, como personas, máquinas, procesos o información.
+<p>
+Dentro de un sistema existen varios elementos fundamentales. Primero, los componentes, que son las partes que lo integran; por ejemplo, en una tienda pueden ser los clientes, los empleados y las cajas registradoras. También están las relaciones, que son las interacciones entre estos componentes, como la atención de un cliente por parte de un cajero. Además, un sistema tiene entradas, que son los recursos o datos que ingresan, como la llegada de clientes o productos; y procesos, que son las actividades que transforman esas entradas, como la venta o el servicio. Como resultado, se generan salidas, que son los productos finales del sistema, por ejemplo, clientes atendidos o ventas realizadas.
+      </p>
+      <p>
+       <b> MODELO</b>
+        <p>
+          <p>
+            El modelo en la simulación es una representación simplificada de un sistema real, diseñada para estudiar su comportamiento sin necesidad de experimentar directamente con la realidad. Su propósito principal es comprender, analizar y predecir cómo funciona un sistema bajo distintas condiciones, permitiendo tomar decisiones de manera más segura y eficiente.
+<p>
+  <p>
+Un modelo no reproduce todos los detalles del sistema original, sino únicamente aquellos aspectos que son relevantes para el análisis. Esto significa que se construye seleccionando variables, relaciones y procesos importantes, dejando de lado lo innecesario para facilitar su estudio. Gracias a esto, los modelos pueden ser utilizados en diferentes áreas como la ingeniería, la economía o las ciencias sociales.
+            <p>
+              <p>
+               <b> VARIABLES </b>
+                <p>
+                  <p>
+                    Las variables en la simulación son los valores que pueden cambiar dentro de un sistema y permiten analizar su comportamiento. Se utilizan para representar tanto las condiciones iniciales como los resultados del modelo. Existen diferentes tipos, como las variables de entrada (datos que se introducen), las de salida (resultados obtenidos) y las de estado (situación del sistema en un momento determinado). También pueden ser discretas o continuas, y deterministas o aleatorias. En conjunto, las variables son esenciales porque ayudan a comprender, predecir y evaluar el funcionamiento del sistema en distintos escenarios.
+                    <p>
+                      <p>
+                       <b> MODELOS DE SIMULACION </b>
+                        <p>
+                          <p>
+                            Los modelos de simulación son herramientas fundamentales que permiten representar y analizar sistemas reales de manera virtual. Su objetivo es reproducir el comportamiento de un sistema a lo largo del tiempo para estudiar su funcionamiento, detectar problemas y evaluar posibles mejoras sin intervenir directamente en la realidad.
+
+Un modelo de simulación se construye a partir de la identificación de los elementos clave del sistema, como variables, parámetros, procesos y relaciones. Estos elementos se organizan de tal forma que imiten lo que ocurre en el mundo real. Sin embargo, no se busca copiar todo exactamente, sino simplificar el sistema enfocándose en los aspectos más importantes para el análisis.
+                            <p>
+                              <br>
+                              <p>
+                              <b>  TIPOS DE MODELOS DE SIMULACION</b>
+                                <p>
+
+
+                                  <div class="conceptostext">
+                              
+                                   
+
+                              <p>
+                              <li>1. Modelos deterministas</li>
+                             
+                                <li>2. Modelos estocásticos</li>
+                             
+                               <li>3. Modelos estáticos</li>
+                            
+                                <li>4. Modelos dinámicos</li>
+                           
+                                <li>5. Modelos discretos</li>
+                         
+                                <li>6. Modelos continuos
+                               
+                             
+                                <li>7. Modelos híbridos
+                               
+                                <li>8. Modelos de simulación por eventos discretos
+                               
+                                <li>9. Modelos basados en agente
+                              
+                                <li>10. Modelos de Monte Carlo
+                                <p>
+                                   <img src="conceptosba.webp" class="conceptosimg" alt="">
+                                    </div>
+                            
+
+    `;
+  }
+
+  if(seccion === "metodologia") {
+    contenedor.innerHTML = `
+      <h1>1.3  Metodologia de la simulacion</h1>
+
+      <p>
+        La metodología de la simulación es el conjunto de pasos que se siguen para desarrollar un estudio de simulación de manera ordenada, desde la identificación del problema hasta la toma de decisiones. Su objetivo es asegurar que el modelo sea correcto, útil y represente adecuadamente la realidad.
+     <P>
+      <p>
+
+        La metodología de la simulación comienza con la definición del problema, donde se identifica qué se desea analizar o mejorar dentro de un sistema. En esta etapa se establecen los objetivos del estudio, por ejemplo, reducir tiempos de espera o mejorar la eficiencia de un proceso. Después, se realiza la formulación del modelo conceptual, que consiste en describir cómo funciona el sistema, identificando sus elementos principales como variables, procesos, entradas y salidas.
+
+Posteriormente, se lleva a cabo la recolección de datos, donde se obtienen los valores necesarios para alimentar el modelo, como tiempos, cantidades o probabilidades. Estos datos pueden provenir de observaciones reales, registros históricos o estimaciones. Con esta información, se pasa a la construcción del modelo, que puede realizarse mediante herramientas matemáticas o software de simulación.
+
+Una vez construido el modelo, se realiza la verificación, que consiste en comprobar que el modelo esté bien implementado y funcione correctamente según lo planeado. Después, se realiza la validación, que busca asegurar que el modelo represente fielmente la realidad, comparando sus resultados con datos reales.
+
+El siguiente paso es la experimentación, donde se ejecuta la simulación bajo diferentes escenarios para observar el comportamiento del sistema. Esto permite analizar distintas alternativas y posibles soluciones. Posteriormente, se lleva a cabo el análisis de resultados, interpretando la información obtenida para identificar mejoras o tomar decisiones.
+
+Finalmente, se realiza la implementación y documentación, donde se aplican las soluciones propuestas en el sistema real y se documenta todo el proceso para futuras referencias.
+
+En conclusión, la metodología de la simulación es un proceso estructurado que permite estudiar sistemas complejos de manera confiable, facilitando el análisis, la experimentación y la toma de decisiones sin necesidad de intervenir directamente en la realidad.
+        <p>
+
+<div class="metologiatext"
+
+<ul>
+
+          <p>
+            <li><b>Formulación del problema.</b> Implica tener claros los objetivos del proyecto, y expresarlos formalmente.</li>
+
+ <li><b>Diseño del modelo conceptual.</b> Se elabora un diseño conceptual (no ir directamente a codificar). Se puede utilizar herramientas de modelado como los diagramas de flujo o las Redes de Petri.</li>
+
+ <li><b>Recogida de datos.</b> Se deben verificar la cantidad y calidad de los datos obtenidos. ¿Son suficientes? ¿Son confiables?</li>
+
+ <li><b>Construcción del modelo.</b> Se construye el modelo teniendo siempre en cuenta que el propósito no es el modelo en sí, sino resolver el problema. En esta etapa se utiliza algún lengauje de programación, lenguaje de simulación o Software especializado como GPSS, simula, simscript,Dynamo, Ithink, Powersim, Setlla, VenSim, etc (Otal, Serrano y Serrano, 2007).</li>
+
+ <li><b>Verificación y validación.</b> La verificación implica asegurarse de que el modelo de simulación sigue las especificaciones del modelo conceptual. La validación requiere comprobar que las hipótesis de trabajo sean correctas, es decir, el modelo debe basarse en el mundo real para que sus resultados sean válidos. Para esto se puede utilizar la opinión de expertos, o bien analizar con cuánta precisión predice un dato histórico o futuro (Coss).</li>
+
+ <li><b>Análisis.</b> Consiste en experimentar con el modelo realizado. Los autores ya mencionados hacen una interesante observación</li>
+
+ <li>“El valor más importante de un estudio de simulación no son los resultados finales obtenidos con el modelo. El resultado más valioso es el conocimiento adquirido en el proceso de análisis que permite aportar argumentos cualitativos / cuantitativos justificados a favor o en contra de las diferentes opciones de diseño planteadas”.</li>
+
+ <li><b>Documentación.</b> Es importante mantener un documento que permita saber el estado y la evolución del proyecto. El documento final servirá para informar sobre todo el proyecto. Además es útil si en algún momento alguien desea reutilizar el modelo. Se puede utilizar la siguiente estructura: Introducción, objetivos, hipótesis, descripción física del sistema, descripción del modelo, análisis de los experimentos efectuados, conclusiones.</li>
+ <ul>
+ <p>
+    `;
+  }
+
+  if(seccion === "estructura") {
+    contenedor.innerHTML = `
+      <h1>1.4  Estructura y etapas de un estudio de simulacion</h1>
+
+      <p>
+      Un estudio de simulación se organiza en etapas que van desde la definición del sistema hasta la interpretación de resultados y documentación, asegurando un análisis confiable y aplicable.
+        </p>
+        <div class="estructuratext"
+<ul>
+      <p>
+       <li><b>1. Definición del Sistema</b>
+        <p>
+Esta etapa inicial consiste en identificar claramente el sistema a simular, sus límites, componentes principales y cómo interactúa con otros sistemas o su entorno. Se establecen los objetivos del estudio, las variables de interés y los resultados esperados, así como las restricciones y el contexto del problema. 
+<p>
+<li><b>2. Formulación del Modelo</b>
+  <p>
+Se construye un modelo conceptual o matemático que represente el comportamiento del sistema. Esto incluye la definición de variables, relaciones lógicas, diagramas de flujo y supuestos necesarios para simplificar el sistema sin perder su esencia. 
+<p>
+<li><b>3. Recolección de Datos</b>
+  <p>
+Se recopilan los datos necesarios para alimentar el modelo, que pueden provenir de mediciones directas, datos históricos o estimaciones. La calidad y disponibilidad de los datos influye directamente en la precisión del modelo. 
+<p>
+<li><b>4. Implementación del Modelo</b>
+  <p>
+El modelo se implementa en un software de simulación o lenguaje de programación adecuado, como Visual Basic, Java, Delphi, GPSS, SIMULA o PROMODEL. Esta etapa asegura que el modelo funcione correctamente y pueda generar resultados confiables. 
+<p>
+<li><b>5. Validación y Verificación</b>
+  <p>
+Se comparan los resultados del modelo con datos reales para verificar su exactitud y realizar ajustes necesarios. La validación garantiza que las conclusiones derivadas de la simulación sean confiables. 
+<p>
+<li><b>6. Experimentación</b>
+  <p>
+Una vez validado, se realizan experimentos virtuales con el modelo bajo diferentes escenarios para observar el comportamiento del sistema y evaluar alternativas. Esto incluye pruebas de sensibilidad y diseño de experimentos. 
+<p>
+<li><b>7. Análisis e Interpretación de Resultados</b>
+  <p>
+Se analizan los datos obtenidos de la simulación para identificar patrones, tendencias y cuellos de botella, comparando los resultados con los objetivos iniciales y tomando decisiones informadas. 
+<p>
+<li><b>8. Documentación</b>
+  <p>
+Se elabora un informe completo que describe el sistema, el modelo, los datos utilizados, los experimentos realizados y los resultados obtenidos. La documentación permite replicar el estudio y aplicar las conclusiones de manera efectiva. 
+<p>
+<li><b>9. Implementación de Mejoras</b>
+  <p>
+Finalmente, se pueden aplicar cambios o mejoras al sistema real basados en los hallazgos de la simulación, cerrando el ciclo de análisis y optimización. 
+  </ul>
+      </li>
+      </div>
+
+      <p>
+Estas etapas proporcionan un marco estructurado que asegura que un estudio de simulación sea riguroso, confiable y útil para la toma de decisiones en sistemas complejos. 
+<p>
+<p>
+En conclusión, un estudio de simulación sigue una estructura lógica y ordenada que permite comprender sistemas complejos, evaluar escenarios y proponer soluciones efectivas, convirtiéndose en una herramienta clave para la optimización y la toma de decisiones en distintos ámbitos.
+    <p>
+    `;
+  }
+
+  if(seccion === "etapas") {
+    contenedor.innerHTML = `
+      <h1>1.5  Etapas de un proyecto de simulacion</h1>
+
+        <p>
+Un proyecto de simulación es una herramienta poderosa que permite 
+analizar y comprender el comportamiento de sistemas complejos sin 
+la necesidad de experimentar directamente con ellos. Para llevar a 
+cabo un proyecto de simulación de manera efectiva, es esencial 
+seguir una serie de etapas estructuradas que guían desde la 
+identificación del problema hasta la implementación de soluciones 
+basadas en los resultados obtenidos. A continuación, se detallan las 
+etapas fundamentales de un proyecto de simulación: 
+<p>
+      
+<div class="etapastext"
+<ul>
+<li><b>1. Formulación del Problema </b>
+<p>Esta etapa inicial implica definir con precisión el problema que 
+se desea abordar mediante la simulación. Es crucial 
+comprender el sistema en cuestión, identificar las variables 
+clave y establecer los objetivos específicos del estudio. Una 
+formulación clara del problema sienta las bases para el éxito 
+del proyecto. <p></li>
+
+<li><b>2. Establecimiento de Objetivos y Planificación del Proyecto  </b>
+<p>Una vez definido el problema, se deben establecer los objetivos 
+que se pretenden alcanzar con la simulación. Esto incluye 
+determinar las preguntas que el estudio debe responder y los 
+criterios de desempeño que se evaluarán. Además, es 
+fundamental desarrollar un plan detallado del proyecto que 
+contemple las etapas a seguir, los recursos necesarios y el 
+cronograma de actividades.<p> </li>
+
+<li><b>3. Diseño del Modelo Conceptual  </b>
+<p>En esta fase, se elabora una representación abstracta del 
+sistema real, identificando las variables, parámetros y 
+relaciones que lo componen. El modelo conceptual debe ser una 
+simplificación precisa del sistema, capturando su esencia sin 
+incluir detalles innecesarios. Herramientas como diagramas de 
+flujo o redes de Petri pueden ser útiles en esta etapa.<p></li> 
+
+<li><b>4. Recolección y Análisis de Datos  </b>
+<p>Para alimentar y validar el modelo, es necesario recopilar datos 
+relevantes del sistema real. Esto puede incluir datos históricos, 
+mediciones directas o información obtenida de expertos. Es 
+importante asegurarse de que los datos sean precisos y 
+representativos, ya que la calidad de la simulación depende en 
+gran medida de la calidad de los datos utilizados.<p> </li>
+
+<li><b>5. Implementación del Modelo en la Computadora </b> 
+<p>Con el modelo conceptual y los datos disponibles, se procede a 
+desarrollar el modelo de simulación en una plataforma 
+computacional. Esto puede implicar el uso de lenguajes de 
+programación, lenguajes de simulación o software especializado 
+como GPSS, SIMULA o PROMODEL. La implementación debe ser 
+rigurosa para garantizar que el modelo funcione correctamente 
+y produzca resultados confiables. <p></li>
+
+<li><b>6. Verificación y Validación  </b>
+<p>La verificación consiste en asegurarse de que el modelo de 
+simulación se ha implementado correctamente y funciona según 
+lo previsto. La validación, por otro lado, implica comprobar que 
+el modelo representa con precisión el comportamiento del 
+sistema real. Esto puede lograrse comparando los resultados 
+del modelo con datos reales o consultando con expertos en la 
+materia. <p></li>
+
+<li><b>7. Experimentación y Análisis de Resultados  </b>
+<p>Una vez validado el modelo, se realizan experimentos para 
+evaluar el comportamiento del sistema bajo diferentes 
+escenarios. Esto permite analizar cómo responden las variables 
+del sistema ante cambios en las condiciones iniciales o en los 
+parámetros. Los resultados de estos experimentos deben ser 
+analizados para extraer conclusiones significativas y formular 
+recomendaciones. <p></li>
+
+<li><b>8. Documentación y Presentación de Resultados  </b>
+<p>Es fundamental documentar todo el proceso de simulación, 
+desde la formulación del problema hasta el análisis de los 
+resultados. La documentación debe ser clara y detallada, 
+facilitando la comprensión y replicación del estudio. Además, se 
+deben presentar los hallazgos de manera efectiva, utilizando 
+gráficos, tablas y descripciones que comuniquen claramente las 
+conclusiones y recomendaciones derivadas del estudio.<p></li>
+
+<li><b>9. Implementación de Recomendaciones y Seguimiento  </b>
+<p>Finalmente, las recomendaciones basadas en los resultados de 
+la simulación deben ser implementadas en el sistema real. Es 
+importante realizar un seguimiento para evaluar la efectividad 
+de las acciones tomadas y realizar ajustes si es necesario. Este 
+ciclo de retroalimentación asegura que el proyecto de 
+simulación tenga un impacto positivo y duradero en la mejora 
+del sistema. 
+Seguir estas etapas de manera sistemática y rigurosa permite llevar a 
+cabo proyectos de simulación efectivos que proporcionen información 
+valiosa para la toma de decisiones y la optimización de sistemas 
+complejos.<p></li>
+  <br>
+  <br>
+  <br>
+   <br>
+  <br>
+  <br>
+  <br>
+   <br>
+  <br>
+  <br>
+  <br>
+      </p>
+</div>
+      <p>
+        En conclucion todas forman un proceso ordenado y esencial para garantizar resultados confiables y útiles. Cada etapa, desde la definición del problema hasta la implementación, cumple una función específica que permite comprender el sistema, construir un modelo adecuado y analizar diferentes escenarios sin afectar la realidad.
+<p>
+  <p>
+En conjunto, estas etapas aseguran que el estudio no se base en suposiciones, sino en un análisis estructurado y validado. Gracias a ello, la simulación se convierte en una herramienta eficaz para reducir riesgos, optimizar recursos y apoyar la toma de decisiones. En conclusión, seguir correctamente cada fase del proceso es clave para obtener soluciones reales y mejorar el desempeño de cualquier sistema.
+      </p>
+
+      <img src="etapasimg.png" class="etapasimag" alt="">
+
+    `;
+  }
+
+  if(seccion === "elementos") {
+    contenedor.innerHTML = `
+      <h1>1.6  Elementos basicos de un simulador de eventos discretos</h1>
+
+      <p>
+       La simulación de eventos discretos es un enfoque de modelado ampliamente utilizado en herramientas de soporte de decisiones para la logística y la gestión de la cadena de suministro.
+<p>
+
+  <img src="Elementos-básicos-de-un-simulador-de-eventos-discretos.png" class="elebasiimg" alt="">
+
+  <ul>
+<li>Se basa en un modelo de cálculo.</li>
+<li>Puede contener una o varias variables de entrada y de salida.</li>
+<li>Las variables de entrada son discretas.</li>
+<li>Sirve para evaluar los efectos de ciertas situaciones ante determinadas decisiones.</li>
+<li>Apoya la toma de decisiones para que esta sea rápida y segura.</li>
+
+
+       <h1>Componentes</h1>
+
+<b>Estado:</b>
+
+<p>
+Un estado del sistema es un conjunto de variables que captura las propiedades sobresalientes del sistema a estudiar. La trayectoria del estado a lo largo del tiempo S(t) puede representarse matemáticamente mediante una función escalonada cuyo valor puede cambiar cada vez que ocurre un evento.
+<p>
+
+<b>Reloj:</b>
+<p>
+La simulación debe realizar un seguimiento del tiempo de simulación actual, en cualquier unidad de medida que sea adecuada para el sistema que se está modelando. En simulaciones de eventos discretos, a diferencia de las simulaciones continuas, el tiempo ‘salta‘ porque los eventos son instantáneos: el reloj salta a la hora de inicio del siguiente evento a medida que avanza la simulación.
+<p>
+
+
+<b>Lista de eventos:</b>
+<p>
+La simulación mantiene al menos una lista de eventos de simulación. Esto a veces se denomina conjunto de eventos pendientes porque enumera los eventos que están pendientes como resultado de un evento simulado previamente pero que aún no se han simulado. Un evento se describe por el momento en que ocurre y un tipo, que indica el código que se utilizará para simular ese evento. Es común que el código del evento se parametrice, en cuyo caso, la descripción del evento también contiene parámetros para el código del evento.
+Cuando los eventos son instantáneos, las actividades que se extienden en el tiempo se modelan como secuencias de eventos. Algunos marcos de simulación permiten especificar el tiempo de un evento como un intervalo, dando la hora de inicio y la hora de finalización de cada evento.
+Los motores de simulación de un solo subproceso basados en eventos instantáneos tienen solo un evento actual. Por el contrario, los motores de simulación multiproceso y los motores de simulación que admiten un modelo de evento basado en intervalos pueden tener múltiples eventos actuales. En ambos casos, existen problemas importantes con la sincronización entre eventos actuales.
+<p>
+
+<b>Generadores de números aleatorios: </b>
+<p>
+La simulación necesita generar variables aleatorias de varios tipos, dependiendo del modelo del sistema. Esto se logra mediante uno o más generadores de números pseudoaleatorios. El uso de números pseudoaleatorios en lugar de números aleatorios verdaderos es un beneficio si una simulación necesita una repetición con exactamente el mismo comportamiento.
+Uno de los problemas con las distribuciones de números aleatorios utilizados en la simulación de eventos discretos es que las distribuciones de tiempos de eventos en estado estacionario pueden no conocerse de antemano. Como resultado, el conjunto inicial de eventos colocados en el conjunto de eventos pendientes no tendrá tiempos de llegada representativos de la distribución en estado estacionario. Este problema generalmente se resuelve iniciando el modelo de simulación. Solo se hace un esfuerzo limitado para asignar tiempos realistas al conjunto inicial de eventos pendientes. Sin embargo, estos eventos programan eventos adicionales y, con el tiempo, la distribución de los tiempos de eventos se acerca a su estado estacionario. Esto se llama bootstrapping del modelo de simulación. Al recopilar estadísticas del modelo en ejecución, es importante ignorar los eventos que ocurren antes de alcanzar el estado estable o ejecutar la simulación durante el tiempo suficiente para que el comportamiento de arranque se vea abrumado por el comportamiento en estado estable.
+<p>
+  
+  <b>Estadísticas:</b>
+<p>
+  La simulación generalmente realiza un seguimiento de las estadísticas del sistema, que cuantifican los aspectos de interés. En un modelo de simulación, las métricas de rendimiento no se derivan analíticamente de las distribuciones de probabilidad, sino más bien como promedios sobre las réplicas, es decir, diferentes ejecuciones del modelo. Los intervalos de confianza generalmente se construyen para ayudar a evaluar la calidad del resultado.
+<p>
+
+<b>Condición final:</b>
+<p>
+Debido a que los eventos son bootstrap, teóricamente, una simulación de eventos discretos podría ejecutarse para siempre. Por lo tanto, el diseñador de la simulación debe decidir cuándo finalizará la simulación. Las opciones típicas son «en el tiempo t» o «después de procesar n número de eventos» o, más generalmente, «cuando la medida estadística X alcanza el valor x«.
+<p>
+    `;
+  }
+
+  if(seccion === "ventajas") {
+    contenedor.innerHTML = `
+      <h1>1.7  Ventajas y desventajas de la simulacion</h1>
+
+      <p>
+       <h1>Ventajas de la simulación</h1>
+
+<h2><ul>Reducción del riesgo y aumento de la seguridad</ul></h2
+
+<p>Una de las contribuciones más significativas es su capacidad para evitar peligros reales al permitir la práctica de actividades críticas en entornos controlados. Por ejemplo, en la formación de pilotos o cirujanos, los errores cometidos durante la simulación no tienen consecuencias fatales, lo que ofrece un margen seguro para aprender de los fallos.<p>
+<p>Esta propiedad es crucial en profesiones de alto riesgo donde el más mínimo error puede costar vidas o generar enormes pérdidas económicas. Gracias a esta cualidad, se mejora la preparación sin comprometer la integridad física ni los recursos.<p>
+
+<h2><ul>Mejora del aprendizaje práctico</ul></h2
+<p>A diferencia de la teoría tradicional, la simulación ofrece una experiencia inmersiva que facilita la comprensión profunda de fenómenos complejos. En la educación, por ejemplo, permite a los estudiantes aplicar conceptos en situaciones reales sin salir del aula.<p>
+
+<p>Este tipo de aprendizaje activo contribuye al desarrollo del pensamiento crítico, la resolución de problemas y la toma de decisiones en tiempo real. Además, se adapta a diferentes estilos de aprendizaje, reforzando la retención de conocimientos a través de la acción directa.<p>
+
+<h2><ul>Optimización de recursos y reducción de costos</ul></h2
+La implementación de escenarios virtuales o replicados evita gastos innecesarios en materiales, infraestructura o mano de obra para pruebas reales. En sectores industriales y científicos, esto se traduce en un ahorro considerable al poder predecir fallos, probar diseños o entrenar personal sin producir objetos físicos.<p>
+
+Incluso en áreas como la defensa o la gestión de emergencias, permite ensayar estrategias sin movilizar tropas o equipos reales. A largo plazo, la simulación resulta más económica y eficiente que los métodos tradicionales de ensayo-error.<p>
+
+<h2><ul>Personalización y adaptabilidad</ul></h2
+Los entornos simulados pueden ajustarse fácilmente a diferentes niveles de dificultad, perfiles de usuario o situaciones específicas. Esto permite que cada persona practique según sus necesidades, reforzando sus debilidades sin afectar el ritmo de los demás.<p>
+
+En la medicina, por ejemplo, un estudiante puede repetir una operación tantas veces como necesite hasta perfeccionarla. Esta flexibilidad convierte la simulación en una herramienta inclusiva y altamente adaptable a múltiples contextos.<p>
+
+<h2><ul>Toma de decisiones basada en datos</ul></h2
+Simular situaciones permite analizar múltiples variables y prever resultados antes de ejecutarlos en la realidad. Esto es especialmente útil en campos como la economía, la ingeniería o la gestión de proyectos, donde pequeñas decisiones pueden tener grandes repercusiones.<p>
+
+Con la ayuda de modelos computacionales, se pueden evaluar distintos escenarios y escoger el más eficiente o menos riesgoso. De esta manera, la simulación actúa como una brújula que guía las decisiones estratégicas con base científica.<p>
+
+<h2><ul>Desarrollo tecnológico y científico</ul></h2
+El uso constante de la simulación impulsa la innovación y el avance del conocimiento en diversas disciplinas. Gracias a ella, es posible experimentar con teorías, validar hipótesis y desarrollar nuevos productos en laboratorios virtuales sin necesidad de esperar las condiciones ideales del mundo real.<p>
+
+Este dinamismo acelera la investigación, reduciendo tiempos y abriendo caminos que antes eran inalcanzables. Así, no solo mejora el presente, sino que proyecta soluciones para los desafíos del futuro.<p>
+
+  <div class="espacio2"></div>
+
+<h1>Desventajas de la simulación</h1>
+<h2><ul>Falta de realismo en situaciones complejas</ul></h2
+Aunque las simulaciones intentan imitar la realidad, nunca logran reproducirla con total fidelidad, especialmente en contextos que dependen del comportamiento humano, las emociones o factores impredecibles. Por más detallado que sea un modelo, siempre existirán matices y variables que escapan al control de los algoritmos o programaciones.<p>
+
+Esto puede generar una falsa sensación de seguridad en quienes se entrenan o toman decisiones basadas exclusivamente en escenarios virtuales. La diferencia entre un entorno artificial y uno real puede ser suficiente para invalidar conclusiones aparentemente sólidas.<p>
+
+<h2><ul>Dependencia excesiva de la tecnología</ul></h2
+A medida que se recurre más a entornos simulados, se corre el riesgo de desarrollar una fuerte dependencia tecnológica que puede debilitar habilidades humanas fundamentales. En lugar de fomentar el juicio crítico en situaciones reales, se entrena a los individuos para responder a patrones predecibles programados en el sistema.<p>
+
+Si hay una falla técnica, una limitación en el software o simplemente un escenario inesperado, quienes se apoyaron demasiado en simulaciones pueden sentirse desorientados o incapaces de actuar con eficacia. Esta sobreconfianza en lo digital puede convertirse en una debilidad operativa.<p>
+
+<h2><ul>Costos iniciales elevados</ul></h2
+Aunque a largo plazo se argumenta que las simulaciones ahorran recursos, su implementación inicial suele requerir grandes inversiones en infraestructura, software especializado y capacitación.<p>
+
+No todas las instituciones o empresas pueden permitirse adquirir tecnología de punta ni personal calificado para desarrollarla y operarla. Esto crea una brecha entre quienes tienen acceso a estas herramientas y quienes deben seguir operando con métodos tradicionales, perpetuando desigualdades y limitando el potencial educativo o industrial de ciertas regiones.<p>
+
+<h2><ul>Riesgo de desconexión emocional</ul></h2
+En contextos donde la empatía y las emociones son esenciales, como la medicina o la psicología, la práctica en entornos simulados puede carecer del componente humano real que da sentido a la experiencia.<p>
+
+Interactuar con maniquíes o programas de inteligencia artificial no reemplaza el vínculo que se genera con personas reales, lo cual puede llevar a profesionales a subestimar la importancia del trato interpersonal. Esta falta de involucramiento afectivo también puede generar actitudes mecánicas o desensibilizadas frente a situaciones que, en la vida real, requieren sensibilidad y criterio ético.<p>
+
+<h2><ul>Posibilidad de resultados engañosos</ul></h2
+Una simulación mal diseñada o basada en supuestos erróneos puede ofrecer conclusiones equivocadas que conduzcan a decisiones fallidas. El problema es que, debido a su apariencia científica y visualmente convincente, muchas veces se les otorga una credibilidad injustificada.<p>
+
+Si los datos de entrada no son precisos o si los modelos simplifican demasiado la realidad, se corre el riesgo de actuar en base a información distorsionada. Esto no solo afecta la efectividad de las acciones, sino que también puede tener consecuencias graves a nivel económico, social o ambiental.<p>
+
+<h2><ul>Pérdida del valor de la experiencia directa</ul></h2
+El entrenamiento o el aprendizaje a través de simulaciones puede hacer que se subestime la importancia de vivir situaciones reales, con todos los matices, incertidumbres y reacciones espontáneas que ello implica.<p>
+
+Aunque practicar en un entorno virtual ayuda a adquirir habilidades, la vida cotidiana impone factores como presión social, ruido, distracciones o emociones inesperadas que difícilmente pueden replicarse. Al evitar la exposición directa, se limita el crecimiento personal y profesional que solo se logra enfrentando desafíos auténticos.<p>
+
+<h2><ul>Entre lo posible y lo verdadero</ul></h2
+Como podemos ver, el uso de simulaciones ofrece herramientas poderosas para anticiparse a lo real, pero también presenta trampas sutiles que pueden distorsionar nuestra percepción del mundo.<p>
+
+Entre la eficiencia artificial y la autenticidad de la experiencia directa, se abre una brecha que no siempre es fácil de reconocer. La clave está en usar esta tecnología como complemento, no como sustituto. ¿Hasta qué punto podemos confiar en lo que solo ocurre dentro de una réplica?<p>
+      </p>
+
+<img src="ventajasdes.png" class="ventadesimag" alt="">
+    `;
+  }
+
+   if(seccion === "metodos") {
+    contenedor.innerHTML = `
+      <h1>2.1  Metodos de generacion de numeros pseudoloaleatorios</h1>
+
+      <p>
+Los números pseudoaleatorios son secuencias de números que, 
+aunque generadas por algoritmos determinísticos, imitan las 
+propiedades de los números verdaderamente aleatorios. Son 
+fundamentales en aplicaciones como la simulación, criptografía y 
+métodos estadísticos, donde la generación de datos que aparenten 
+aleatoriedad es esencial. A continuación, se describen algunos de los 
+métodos más destacados para la generación de números 
+pseudoaleatorios: 
+<p>
+
+<h2>1. Método de los Cuadrados Medios</h2>
+<p>
+Este es uno de los métodos más antiguos para generar 
+números pseudoaleatorios, aunque este método es sencillo, su principal desventaja es que 
+puede generar secuencias con periodos cortos y, en algunos 
+casos, converger a cero o a ciclos repetitivos. 
+<p>
+
+<h2>2. Método del Producto Medio </h2>
+<p>
+Este método utiliza dos semillas iniciales para generar la 
+secuencia: 
+Este método puede producir secuencias más largas que el de 
+los cuadrados medios, pero aún puede sufrir de periodos cortos 
+y ciclos repetitivos. 
+<p>
+
+<h2>3. Método Congruencial Lineal </h2>
+<p>
+Es uno de los métodos más utilizados debido a su simplicidad y 
+eficiencia. La fórmula general es: 
+Para obtener una secuencia con un periodo máximo, los parámetros 
+deben elegirse cuidadosamente, cumpliendo ciertas condiciones 
+matemáticas. Este método es ampliamente utilizado en aplicaciones 
+prácticas debido a su capacidad para generar secuencias de alta 
+calidad cuando se configuran adecuadamente los parámetros. 
+<p>
+
+<h2>4. Método Congruencial Multiplicativo </h2>
+<p>
+Es una variante del método congruencial lineal, pero sin el 
+término de incremento c: 
+Este método requiere una cuidadosa selección de los 
+parámetros para asegurar un periodo largo y buenas 
+propiedades estadísticas en la secuencia generada. 
+<p>
+
+<h2>5. Generador de Mersenne Twister </h2>
+<p>
+Desarrollado en 1997, este generador es conocido por su largo 
+periodo y buenas propiedades estadísticas. Es ampliamente 
+utilizado en aplicaciones que requieren una gran cantidad de 
+números pseudoaleatorios, como simulaciones y gráficos por 
+computadora. 
+<p>
+  <p>
+El Mersenne Twister tiene un periodo de  
+2
+19937
+−
+1
+.
+y está 
+diseñado para superar las deficiencias de los métodos 
+congruenciales tradicionales, proporcionando una distribución 
+uniforme y una mayor independencia entre los valores 
+generados. 
+<p>
+  <p>
+Es importante destacar que, aunque estos métodos generan 
+secuencias que pasan muchas pruebas de aleatoriedad, son 
+determinísticos y, por lo tanto, no verdaderamente aleatorios. La 
+elección del método adecuado depende de la aplicación específica y 
+de los requisitos de la misma.
+<p>
+    `;
+  }
+
+  if(seccion === "pruebas") {
+    contenedor.innerHTML = `
+      <h1>2.2  Pruebas estadisticas</h1>
+<h2></h2>
+
+      <p>
+        Puesto que cualquier variable no uniforme, es obtenida a partir de numeros uniformes (0.1), el principal enfasis en pruebas estadisticas es con respecto al generador de numeros pseudoaleatorio, ya que cualquier deficiencia estadistica en la distribucion de la variable aleatorio no-uniforme, se debera exclusivamente a la utilizacion de un deficiente generador.
+      </p>
+
+      <h2> Uniformidad e Independencia o Aleatoriedad</h2>
+      <p>
+        Caracteristicas necesarias para que estos numeros sean aptos en la simulacion.
+      <p>
+
+        <h2>Pruebas para la uniformidad:</h2>
+        <br>
+      <h3>Prueba de Chi-Cuadrado</h3
+        <p>
+La prueba de Chi-Cuadrado evalua si
+la distribución observada se ajusta a
+una distribución teórica esperada. Es
+útil para verificar la independencia
+entre variables categóricas.
+          <p>
+<h3>Prueba e Kolmogorov Smirnov</h3>
+<p>
+Esta prueba compara dos
+distribuciones para determinar si
+provienen de la misma distribución
+subyacente. Es especialmente útil
+para evaluar la adecuación de los
+números pseudoaleatorios.
+  <p>
+
+<h3>Prueba de Runs</h3>
+<p>
+La prueba de Runs se utiliza para
+evaluar la secuencia de números
+en una serie de eventos. Determina
+si los números se distribuyen
+aleatoriamente en la serie.
+  <p>
+    <h3>Test de frecuencia</h3>
+    <p>
+El test de frecuencia se utiliza para
+determinar si el numero de ocurrencias
+de ciertos valores en un conjunto de
+datos es consistente con una
+distribución esperada. Es fundamental
+para validar la aleatoriedad.
+      <p>
+        <h3>Interpretacion de los resultados</h3>
+        <p>
+          Los resultados obtenidos de las pruebas
+estadísticas indican si una secuencia de
+números pseudoaleatorios sigue una
+distribución esperada. Un valor p alto
+sugiere que la secuencia es adecuada,
+mientras que un valor p bajo indica
+posibles desviaciones de la aleatoriedad.
+          <p>
+            <h3>Comparacion de metodos</h3>
+            <p>
+              Al comparar métodos de
+pruebas, como Chi-Cuadrado y
+Kolmogórov-Smirnov, es esencial
+considerar la sensibilidad y
+especificidad de cada uno.
+Algunos métodos pueden
+identificar problemas de
+aleatoriedad que otros pasan por
+alto, afectando la decisión final.
+              <p>
+                <h3>Concluciones y recomendaciones</h3>
+<p>
+  Las pruebas estadísticas son fundamentales
+para validar la pseudoaleatoriedad en
+diversas aplicaciones. Se recomienda
+realizar múltiples pruebas y combinar
+resultados para obtener una evaluación
+integral y confiable.
+  <p>
+
+    `;
+  }
+
+  if(seccion === "conformidad") {
+    contenedor.innerHTML = `
+      <h1>2.2.1  De conformodidad</h1>
+
+      <p>
+        Los números pseudoaleatorios de conformidad se refieren a aquellos que, además de generarse mediante un algoritmo, cumplen (son conformes) con ciertas propiedades estadísticas esperadas de números verdaderamente aleatorios. Es decir, no basta con generarlos: hay que verificar que “se comporten” como aleatorios.
+      </p>
+
+      En este contexto, la conformidad implica que la secuencia de números:
+<ul>
+<li>Sigue una distribución uniforme (todos los valores son igualmente probables)</li>
+<li>No presenta patrones visibles</li>
+<li>Tiene independencia estadística entre valores</li>
+<li>Pasa pruebas estadísticas de aleatoriedad</li>
+</ul>
+<br>
+
+ <p> Los números pseudoaleatorios constituyen una herramienta fundamental en múltiples áreas del conocimiento, como la simulación computacional, la estadística aplicada, la modelación de sistemas complejos y la criptografía. A diferencia de los números verdaderamente aleatorios —que provienen de fenómenos físicos impredecibles—, los números pseudoaleatorios son generados mediante algoritmos deterministas. Esto significa que, aunque su comportamiento aparenta ser aleatorio, en realidad están completamente definidos por una fórmula matemática y un valor inicial denominado semilla. Dentro de este contexto, el concepto de conformidad adquiere especial relevancia, ya que no basta con producir números que “parezcan” aleatorios; es indispensable que estos cumplan con una serie de propiedades estadísticas que garanticen su validez para aplicaciones prácticas.
+<p>
+
+<p>La conformidad en los números pseudoaleatorios se refiere, esencialmente, al grado en que una secuencia generada reproduce las características de una secuencia verdaderamente aleatoria. Estas características no son arbitrarias, sino que responden a criterios bien establecidos dentro de la teoría de la probabilidad y la estadística. Entre las más importantes se encuentran:
+<p>
+
+<ul>
+<li>Uniformidad: los valores deben distribuirse homogéneamente dentro de un intervalo, generalmente (0,1), de modo que todos los subintervalos tengan probabilidades similares.</li>
+<li>Independencia estadística: cada número generado no debe depender de los anteriores, evitando cualquier tipo de relación o patrón predecible.</li>
+<li>Ausencia de patrones: la secuencia no debe mostrar regularidades visibles, repeticiones tempranas o estructuras cíclicas evidentes.</li>
+<li>Periodo largo: aunque toda secuencia eventualmente se repite, el ciclo debe ser lo suficientemente extenso para no afectar su uso práctico.</li>
+<ul>
+  <br>
+<p>  
+Este último punto es especialmente importante, ya que la naturaleza determinista de estos algoritmos implica necesariamente la repetición. Sin embargo, generadores modernos como el Mersenne Twister han sido diseñados para maximizar su periodo y mejorar sus propiedades estadísticas, lo que los convierte en estándares ampliamente aceptados en entornos científicos y computacionales.
+<p>
+  <p>
+Para verificar que una secuencia cumple con los criterios de conformidad, se recurre a un conjunto de pruebas estadísticas especializadas. Estas pruebas permiten evaluar diferentes aspectos del comportamiento de los números generados:
+<p>
+<br>
+<ul>
+<li>Prueba de chi-cuadrado: analiza si la distribución observada de los datos coincide con una distribución uniforme esperada.</li>
+<li>Prueba de Kolmogorov-Smirnov: compara la distribución acumulada empírica con la teórica, midiendo la discrepancia máxima entre ambas.</li>
+<li>Prueba de corridas (runs test): detecta la presencia de agrupaciones o patrones en la secuencia.</li>
+<li>Prueba de autocorrelación: evalúa la independencia entre valores, identificando posibles relaciones entre elementos de la serie.</li>
+</ul>
+<br>
+<p>
+Estas pruebas no se aplican de manera aislada, sino como parte de un análisis integral que permite determinar la calidad global del generador. En muchos casos, un generador puede superar una prueba específica y fallar en otra, lo que evidencia la necesidad de evaluaciones múltiples.
+<p>
+  <p>
+No todos los métodos de generación pseudoaleatoria logran cumplir adecuadamente con estos criterios. Existen algoritmos que, aunque simples y rápidos, presentan deficiencias importantes. Entre los problemas más comunes se pueden mencionar:
+<p>
+  <ul>
+<li>Selección inadecuada de parámetros en generadores congruenciales</li>
+<li>Periodos demasiado cortos</li>
+<li>Aparición de ciclos repetitivos</li>
+<li>Distribuciones no uniformes</li>
+<li>Dependencia entre valores consecutivos</li>
+</ul>
+<br>
+<p>
+Estas limitaciones pueden comprometer seriamente la utilidad de los números generados, especialmente en aplicaciones donde la precisión y la confiabilidad son esenciales.
+<p>
+  <p>
+La importancia de la conformidad radica en su impacto directo sobre los resultados obtenidos en distintas áreas de aplicación. Por ejemplo:
+<p>
+  <p>
+Simulación Monte Carlo: requiere números de alta calidad para evitar sesgos en estimaciones probabilísticas.
+Criptografía: demanda secuencias impredecibles para garantizar la seguridad de claves y sistemas.
+Modelación estadística: depende de datos aleatorios confiables para representar fenómenos reales.
+Videojuegos y gráficos computacionales: utilizan números pseudoaleatorios para generar variabilidad y realismo.
+<p>
+  <p>
+En síntesis, los números pseudoaleatorios de conformidad no solo deben generarse mediante algoritmos eficientes, sino también cumplir con rigurosos estándares estadísticos que aseguren su comportamiento adecuado. La combinación de propiedades como uniformidad, independencia y largo periodo, junto con la aplicación sistemática de pruebas de validación, permite garantizar que estas secuencias sean aptas para su uso en contextos científicos, tecnológicos y de seguridad.
+<p>
+    `;
+  }
+
+  if(seccion === "aleatoriedad") {
+    contenedor.innerHTML = `
+      <h1>2.2.2  De aleatoriedad</h1>
+
+      <p>
+        Los números pseudoaleatorios y su aleatoriedad constituyen un tema central dentro de la estadística, la informática y las ciencias aplicadas, ya que de su calidad depende la validez de múltiples procesos como simulaciones, modelos probabilísticos y sistemas de seguridad. Aunque estos números no son verdaderamente aleatorios —porque se generan mediante algoritmos deterministas—, su objetivo principal es imitar lo más fielmente posible el comportamiento de una secuencia aleatoria real. Por ello, el concepto de aleatoriedad se convierte en un criterio fundamental para evaluar su calidad.
+<p>
+  <p>
+La aleatoriedad se refiere al grado en que una secuencia de números carece de orden, patrón o predictibilidad. En términos formales, una secuencia es considerada aleatoria si no existe ninguna regla o estructura que permita anticipar los valores siguientes a partir de los anteriores. En el caso de los números pseudoaleatorios, esta propiedad no es absoluta, sino aproximada: se busca que la secuencia parezca aleatoria desde el punto de vista estadístico, aunque en el fondo esté completamente definida por una semilla inicial y un algoritmo.
+<p>
+  <p>
+Para que una secuencia pseudoaleatoria pueda considerarse adecuada en términos de aleatoriedad, debe cumplir con ciertas propiedades fundamentales:
+<p>
+
+<ul>
+  <li>Uniformidad: todos los valores dentro del intervalo de generación (comúnmente entre 0 y 1) deben tener la misma probabilidad de ocurrir.</li>
+<li>Independencia: cada número debe ser estadísticamente independiente de los demás, evitando relaciones o dependencias entre ellos.</li>
+<li>Impredecibilidad: no debe ser posible anticipar el siguiente valor sin conocer el algoritmo y la semilla.</li>
+<li>Ausencia de patrones: la secuencia no debe presentar repeticiones, ciclos cortos o estructuras visibles.</li>
+</ul>
+<br>
+<p>
+Estas propiedades garantizan que los números generados puedan utilizarse de manera confiable en distintos contextos. Sin embargo, debido a su naturaleza determinista, es necesario evaluar constantemente si estas condiciones se cumplen. Para ello, se emplean diversas pruebas estadísticas de aleatoriedad, diseñadas para detectar desviaciones respecto al comportamiento esperado.
+<p>
+  <p>
+Entre las pruebas más relevantes se encuentran:
+<p>
+
+  <ul>
+<li>Prueba de frecuencia: verifica si los números están distribuidos uniformemente.</li>
+<li>Prueba de corridas (runs test): analiza la secuencia en busca de patrones o agrupaciones anormales.</li>
+<li>Prueba de autocorrelación: evalúa si existe relación entre valores separados por cierta distancia dentro de la secuencia.</li>
+<li>Prueba de Kolmogorov-Smirnov: compara la distribución observada con la distribución teórica uniforme.</li>
+<li>Pruebas espectrales: analizan la estructura en múltiples dimensiones para detectar patrones ocultos.</li>
+</ul>
+<br>
+<p>
+La aplicación de estas pruebas permite determinar si un generador produce números suficientemente aleatorios para un propósito específico. En este sentido, algoritmos modernos como el Mersenne Twister han sido diseñados para superar rigurosas baterías de pruebas, ofreciendo altos niveles de aleatoriedad en aplicaciones científicas y computacionales.
+<p>
+  <p>
+No obstante, existen limitaciones importantes. Algunos generadores simples pueden presentar fallas en su aleatoriedad debido a factores como:
+<p>
+<ul>
+<li>Parámetros mal elegidos</li>
+<li>Periodos de repetición cortos</li>
+<li>Dependencia entre valores consecutivos</li>
+<li>Distribuciones sesgadas</li>
+</ul>
+<br>
+<p>
+Estas deficiencias pueden afectar directamente los resultados en los que se utilizan, generando errores o conclusiones incorrectas. Por ejemplo, en simulaciones numéricas, una baja calidad en la aleatoriedad puede introducir sesgos; en criptografía, puede comprometer la seguridad al hacer predecibles ciertos valores.
+<p>
+  <p>
+La importancia de la aleatoriedad en los números pseudoaleatorios se refleja en su amplia gama de aplicaciones, entre las cuales destacan:
+<p>
+  <ul>
+<li>Simulación de sistemas complejos (métodos Monte Carlo)</li>
+<li>Criptografía y seguridad informática</li>
+<li>Modelos estadísticos y probabilísticos</li>
+<li>Inteligencia artificial y aprendizaje automático</li>
+<li>Videojuegos y gráficos computacionales</li>
+</ul>
+<br>
+<p>
+En conclusión, la aleatoriedad en los números pseudoaleatorios no es una propiedad absoluta, sino un objetivo que se alcanza mediante el diseño cuidadoso de algoritmos y su validación a través de pruebas estadísticas rigurosas. Asegurar un alto grado de aleatoriedad es esencial para garantizar la confiabilidad, precisión y seguridad en las aplicaciones donde estos números son utilizados
+      </p>
+
+    `;
+  }
+
+  if(seccion === "independencia") {
+    contenedor.innerHTML = `
+      <h1>2.2.3  De independencia</h1>
+
+      <p>
+        Los números pseudoaleatorios de independencia constituyen un aspecto fundamental dentro del estudio de la aleatoriedad y la calidad de los generadores numéricos. La independencia estadística es una de las propiedades esenciales que debe cumplir cualquier secuencia pseudoaleatoria para ser considerada adecuada en aplicaciones científicas, tecnológicas o de simulación. En términos generales, la independencia implica que cada número generado en la secuencia no guarda relación con los anteriores, es decir, conocer un valor previo no proporciona información útil para predecir el siguiente.
+<p>
+  <p>
+Desde un enfoque más formal, dos variables aleatorias son independientes si la ocurrencia de una no afecta la probabilidad de ocurrencia de la otra. Aplicado a los números pseudoaleatorios, esto significa que la secuencia debe comportarse como una serie de observaciones completamente desligadas entre sí, aun cuando en realidad son producidas por un algoritmo determinista. Esta aparente contradicción es precisamente el reto en el diseño de generadores: lograr independencia estadística a partir de procesos matemáticos definidos.
+<p>
+La independencia es crucial porque su ausencia introduce correlaciones que pueden distorsionar resultados. Por ejemplo, si los números generados presentan dependencia, pueden aparecer patrones como tendencias crecientes, repeticiones periódicas o agrupaciones, lo cual invalida su uso en simulaciones o análisis probabilísticos. En métodos como los de Monte Carlo, donde se asume que los valores son independientes, cualquier violación de esta condición puede generar estimaciones sesgadas o incorrectas.
+<p>
+  <p>
+Para evaluar si una secuencia cumple con la propiedad de independencia, se utilizan diversas pruebas estadísticas especializadas. Entre las más relevantes se encuentran:
+<p>
+  <ul>
+<li>Prueba de autocorrelación: mide la relación entre valores de la secuencia separados por cierta distancia (rezago). Si existe correlación significativa, la independencia se ve comprometida.</li>
+<li>Prueba de corridas (runs test): analiza la secuencia para detectar agrupaciones anormales de valores altos y bajos, lo que puede indicar dependencia.</li>
+<li>Prueba de series: examina pares o grupos de números consecutivos para identificar patrones estructurales.</li>
+<li>Prueba de independencia por bloques: divide la secuencia en subconjuntos y evalúa si estos se comportan de manera independiente entre sí.</li>
+</ul>
+<br>
+<p>
+Estas pruebas permiten detectar distintos tipos de dependencia, ya sea a corto o largo plazo, y son fundamentales para validar la calidad de un generador.
+<p>
+  <p>
+En cuanto a los métodos de generación, algunos algoritmos presentan mejores propiedades de independencia que otros. Generadores simples, como los congruenciales lineales, pueden mostrar correlaciones si no se eligen adecuadamente sus parámetros. En contraste, algoritmos más avanzados, como el Mersenne Twister, han sido diseñados para minimizar este tipo de problemas, ofreciendo secuencias con alta independencia estadística y largos periodos.
+<p>
+  <p>
+No obstante, incluso los mejores generadores tienen limitaciones inherentes debido a su naturaleza determinista. Por ello, en aplicaciones críticas, especialmente en criptografía, se utilizan generadores criptográficamente seguros, que incorporan mecanismos adicionales para garantizar no solo independencia, sino también impredecibilidad.
+<p>
+  <p>
+Entre los principales problemas asociados a la falta de independencia se pueden destacar:
+<p>
+
+<ul>
+<li>Presencia de patrones repetitivos</li>
+<li>Dependencia entre valores consecutivos</li>
+<li>Correlación a diferentes escalas (corto y largo plazo)</li>
+<li>Reducción de la variabilidad efectiva de la secuencia</li>
+<li>Resultados sesgados en simulaciones</li>
+</ul>
+<br>
+<p>
+La importancia de la independencia se refleja en su impacto directo en diversas áreas de aplicación. En simulación computacional, garantiza que los experimentos virtuales reproduzcan adecuadamente la variabilidad de sistemas reales. En estadística, permite realizar inferencias válidas a partir de muestras generadas artificialmente. En criptografía, contribuye a evitar la predicción de valores futuros, lo cual es esencial para la seguridad.
+<p>
+  <p>
+En conclusión, los números pseudoaleatorios de independencia representan un requisito clave dentro del estudio de la aleatoriedad. Aunque generados mediante algoritmos deterministas, deben comportarse como si cada valor fuera completamente independiente de los demás. La verificación de esta propiedad mediante pruebas estadísticas rigurosas es indispensable para asegurar la confiabilidad y validez de los resultados en cualquier aplicación que dependa del uso de números pseudoaleatorios.
+      </p>
+
+    `;
+  }
+
+  if(seccion === "montecarlo") {
+    contenedor.innerHTML = `
+      <h1>2.3  Metodo de Monte Carlo</h1>
+
+      <p>
+       El método de Monte Carlo es una técnica computacional ampliamente utilizada para resolver problemas matemáticos y físicos mediante el uso de números aleatorios o pseudoaleatorios. Su principio fundamental consiste en utilizar el azar para simular múltiples escenarios posibles y, a partir de ellos, obtener aproximaciones numéricas de soluciones que serían difíciles o imposibles de calcular de forma exacta mediante métodos analíticos.
+<p>
+  <p>
+       El nombre de este método hace referencia al famoso casino de Monte Carlo Casino, debido a la naturaleza probabilística y aleatoria que caracteriza tanto a los juegos de azar como a esta técnica. Fue desarrollado durante la década de 1940 por científicos como John von Neumann y Stanislaw Ulam, en el contexto de investigaciones relacionadas con la energía nuclear.
+<p>
+
+<div class="espacio3"></div>
+<img src="monte carlos.webp" class="montecarloimg" alt="">
+<img src="Stanislaw Ulam.webp" class="montecarlo1img" alt="">
+<img src="john von neumann.webp" class="montecarlo2img" alt="">
+
+
+  <p>
+       Desde el punto de vista conceptual, el método de Monte Carlo se basa en la generación de una gran cantidad de números pseudoaleatorios que cumplen propiedades de uniformidad, independencia y aleatoriedad. Estos números se utilizan para modelar variables inciertas dentro de un sistema, permitiendo simular su comportamiento bajo diferentes condiciones. A medida que aumenta el número de simulaciones, los resultados tienden a converger hacia el valor real, de acuerdo con principios estadísticos como la ley de los grandes números.
+<p>
+  <br>
+  <p>
+       El procedimiento general del método puede describirse en las siguientes etapas:
+<p>
+<ul>
+<li>Definición del problema: se identifica el fenómeno o sistema que se desea analizar, generalmente con componentes aleatorios o inciertos.</li>
+
+
+<li>Modelado probabilístico: se establecen las variables aleatorias y sus distribuciones asociadas.</li>
+
+
+<li>Generación de números pseudoaleatorios: se utilizan algoritmos para producir valores que simulen el comportamiento aleatorio del sistema.</li>
+
+
+<li>Simulación repetitiva: se ejecuta el modelo muchas veces, cada una con diferentes valores generados.</li>
+
+
+<li>Análisis de resultados: se procesan los datos obtenidos para estimar valores esperados, probabilidades o comportamientos del sistema.</li>
+</ul>
+<br>
+
+<p>
+Una de las aplicaciones más clásicas del método de Monte Carlo es la estimación del valor de π. Esto se logra generando puntos aleatorios dentro de un cuadrado que contiene un círculo inscrito y calculando la proporción de puntos que caen dentro del círculo. Esta proporción se relaciona directamente con el valor de π, mostrando cómo un problema geométrico puede resolverse mediante simulación aleatoria.
+<p>
+  <p>
+El método de Monte Carlo presenta varias ventajas que explican su amplia utilización:
+<p>
+<ul>
+<li>Permite resolver problemas complejos donde no existen soluciones analíticas sencillas</li>
+
+
+<li>Es flexible y adaptable a distintos tipos de sistemas</li>
+
+
+<li>Su implementación es relativamente sencilla con ayuda de computadoras</li>
+
+
+<li>Mejora su precisión al aumentar el número de simulaciones</li>
+
+<br>
+<p>Sin embargo, también presenta ciertas limitaciones:<p>
+
+<li>Requiere un gran número de iteraciones para obtener resultados precisos</li>
+
+
+<li>Depende de la calidad de los números pseudoaleatorios utilizados</li>
+
+
+<li>Puede ser computacionalmente costoso en problemas de alta complejidad</li>
+
+
+<li>Los resultados son aproximaciones, no soluciones exactas</li>
+<ul/>
+<br>
+<p>
+La calidad del método está directamente relacionada con las propiedades de los números pseudoaleatorios empleados. Si estos no cumplen con criterios de uniformidad, independencia y aleatoriedad, los resultados pueden presentar sesgos significativos. Por esta razón, es común utilizar generadores avanzados como el Mersenne Twister en este tipo de simulaciones.
+<p>
+  <p>
+El método de Monte Carlo tiene aplicaciones en una amplia variedad de campos, entre los que destacan:
+<p>
+<ul>
+<li>Física: simulación de partículas y procesos nucleares</li>
+
+
+<li>Finanzas: evaluación de riesgos y valoración de instrumentos financieros</li>
+
+
+<li>Ingeniería: análisis de sistemas complejos y confiabilidad</li>
+
+
+<li>Estadística: estimación de integrales y parámetros</li>
+
+
+<li>Inteligencia artificial: optimización y aprendizaje</li>
+<br>
+
+</ul>
+<p>El método de Monte Carlo es una herramienta poderosa que utiliza la aleatoriedad como medio para aproximar soluciones a problemas complejos. Su eficacia depende tanto del número de simulaciones realizadas como de la calidad de los números pseudoaleatorios utilizados, lo que lo convierte en un claro ejemplo de la interrelación entre la teoría de la probabilidad, la computación y el análisis numérico.<p>
+      </p>
+    `;
+  }
+
+  if(seccion === "caracteristicas") {
+    contenedor.innerHTML = `
+      <h1>2.3.1  Caracteristicas</h1>
+
+<p>
+Los números pseudoaleatorios son valores generados mediante algoritmos matemáticos que simulan aleatoriedad. Aunque parecen aleatorios, en realidad siguen reglas definidas.
+<p>
+  <p>
+Principales características:
+<p>
+  <ul>
+
+<h4>Determinísticos</h4>
+
+<li>Se generan a partir de una fórmula matemática.</li>
+<li>Si se usa la misma semilla, se obtiene la misma secuencia de números.</li>
+<br>
+<h4>Reproducibles</h4>
+<li>Permiten repetir experimentos obteniendo los mismos resultados.</li>
+<li>Son útiles en simulaciones y pruebas de programas.</li>
+<br>
+<h4>Distribución uniforme</h4>
+<li>Idealmente, todos los números tienen la misma probabilidad de aparecer.</li>
+<li>Se distribuyen de manera equilibrada dentro de un rango.</li>
+<br>
+<h4>Periodicidad</h4>
+<li>La secuencia de números eventualmente se repite.</li>
+<li>Un buen generador tiene un período muy largo.</li>
+<br>
+<h4>Independencia aparente</h4>
+<li>Cada número parece no depender del anterior.</li>
+<li>En realidad, sí existe una relación matemática entre ellos.</li>
+<br>
+<h4>Rapidez de generación</h4>
+<li>Se producen rápidamente mediante algoritmos.</li>
+<li>Son eficientes para uso en computadoras.</li>
+<br>
+<h4>Dependencia de la semilla</h4>
+<li>La secuencia depende del valor inicial (semilla).</li>
+<li>Cambiar la semilla genera una secuencia diferente.</li>
+</ul>
+</p>
+
+      <p>
+    En conclusión, los números pseudoaleatorios representan una herramienta fundamental en el mundo de la informática, las matemáticas y la tecnología en general. Aunque no son verdaderamente aleatorios, ya que dependen de algoritmos determinísticos y de un valor inicial llamado semilla, logran imitar de manera bastante eficaz el comportamiento de la aleatoriedad en múltiples aplicaciones prácticas.
+<p>
+  <p>
+Su importancia radica en que permiten generar grandes cantidades de datos de forma rápida, controlada y reproducible, lo cual es esencial en áreas como la simulación de fenómenos reales, el desarrollo de videojuegos, el análisis estadístico y diversos procesos computacionales. Además, su capacidad de reproducir secuencias exactas facilita la verificación de resultados y la corrección de errores en programas.
+<p>
+  <p>
+Sin embargo, también es importante reconocer sus limitaciones. Al no ser completamente aleatorios, pueden presentar patrones o repetirse después de cierto tiempo (periodicidad), lo que puede ser un problema en aplicaciones que requieren alta seguridad, como la criptografía. Por esta razón, en estos casos se utilizan generadores más avanzados o métodos basados en fenómenos físicos.
+<p>
+  <p>
+En general, los números pseudoaleatorios constituyen una solución eficiente y práctica para simular aleatoriedad en sistemas digitales. Su uso adecuado depende del contexto y de la calidad del generador empleado, por lo que es fundamental comprender sus características, ventajas y desventajas para aplicarlos correctamente en cada situación.
+      </p>
+    `;
+  }
+
+  if(seccion === "aplicaciones") {
+    contenedor.innerHTML = `
+      <h1>2.3.2  Aplicaciones</h1>
+<p>
+Los números pseudoaleatorios tienen una gran variedad de usos en diferentes áreas debido a su capacidad para simular comportamientos aleatorios de manera eficiente.
+<p>
+<p>
+Principales aplicaciones:
+<p>
+
+
+<h3>🎮 Videojuegos</h3>
+<ul>
+<li>Generación de eventos aleatorios (enemigos, recompensas, mapas).</li>
+<li>Comportamiento impredecible de personajes.</li>
+<li>Simulación de azar en juegos (dados, cartas, loot).</li>
+</ul>
+<br>
+<h3>🧪 Simulación de sistemas</h3>
+<li>Modelado de fenómenos naturales (clima, tráfico, epidemias).</li>
+<li>Simulaciones científicas y experimentos virtuales.</li>
+<li>Métodos como Monte Carlo..</li>
+<br>
+<h3>📊 Estadística</h3>
+<li>Selección de muestras aleatorias.</li>
+<li>Pruebas y análisis de datos.</li>
+<li>Generación de datos para experimentos.</li>
+<br>
+<h3>🔐 Criptografía</h3>
+<li>Generación de claves y contraseñas (con generadores seguros).</li>
+<li>Protocolos de seguridad en internet.</li>
+<li>Cifrado de información.</li>
+<br>
+<h3>💻 Programación y pruebas</h3>
+<li>Pruebas de software (testing).</li>
+<li>Generación de datos de prueba.</li>
+<li>Simulación de entradas de usuario.</li>
+<br>
+<h3>🎲 Juegos de azar</h3>
+<li>Simulación de ruletas, dados y cartas.</li>
+<li>Sistemas de apuestas digitales.</li>
+<br>
+<h3>🤖 Inteligencia artificial</h3>
+<li>Inicialización de parámetros en modelos.</li>
+<li>Algoritmos de aprendizaje automático.</li>
+<li>Exploración de soluciones en problemas complejos.</li>
+<br>
+      <p>
+       Los números pseudoaleatorios son una herramienta esencial en el desarrollo de múltiples tecnologías modernas, ya que permiten simular la aleatoriedad de forma eficiente mediante algoritmos matemáticos. Aunque su naturaleza es determinista y dependen de una semilla inicial, su comportamiento logra ser lo suficientemente impredecible para la mayoría de las aplicaciones prácticas.
+<p>
+  <p>
+Su utilidad se extiende a diversos campos como los videojuegos, donde aportan dinamismo e imprevisibilidad; la simulación de fenómenos reales, facilitando el estudio de sistemas complejos; la estadística, al permitir el análisis de datos mediante muestras aleatorias; y la programación, donde son fundamentales para pruebas y desarrollo de software. Asimismo, juegan un papel importante en la inteligencia artificial y en la criptografía, aunque en este último caso se requieren generadores más sofisticados para garantizar la seguridad.
+<p>
+  <p>
+A pesar de sus ventajas, es importante considerar sus limitaciones, como la periodicidad y la posibilidad de predecir la secuencia si se conoce el algoritmo y la semilla. Por ello, su uso debe adaptarse al contexto, eligiendo el tipo de generador adecuado según el nivel de precisión o seguridad requerido.
+<p>
+  <p>
+En general, los números pseudoaleatorios representan una solución práctica, rápida y versátil para simular procesos aleatorios en entornos digitales, convirtiéndose en un elemento clave en el avance de la ciencia, la tecnología y la informática.
+<p>
+</p>
+    `;
+  }
+
+  if(seccion === "problemas") {
+    contenedor.innerHTML = `
+      <h1>2.3.3  Solucion de problemas</h1>
+
+      <p>
+        La simulación es una técnica que permite representar sistemas reales mediante modelos,
+        con el objetivo de analizar su comportamiento y mejorar la toma de decisiones.
+      <p>
+        <p>
+Supongamos que tenemos una moto, que para su funcionamiento depende de que al menos 2 de sus 4 partes principales (por ejemplo: motor, batería, sistema eléctrico y combustible) estén en buen estado. Queremos calcular cuánto tiempo, en promedio, la moto seguirá funcionando antes de fallar.
+<p>
+  <p>
+Ahora imaginemos que cada una de estas partes tiene una vida útil que no es exacta, sino aleatoria. Por ejemplo, cada parte puede durar entre 1000 y 5000 horas, dependiendo de diferentes factores. Para representar esto, utilizamos números pseudoaleatorios.
+<p>
+  <p>
+Primero, generamos números pseudoaleatorios entre 0 y 1. Estos números nos ayudan a simular diferentes tiempos de vida posibles. Después, los transformamos a un rango más realista, en este caso entre 1000 y 5000 horas. Así, cada número representa cuánto tiempo durará una parte de la moto.
+<p>
+  <p>
+Luego, generamos 4 valores, uno para cada componente. Estos valores representan el tiempo en que cada parte fallará. Después, ordenamos esos tiempos de menor a mayor para saber cuál falla primero, cuál después, y así sucesivamente.
+<p>
+  <p>
+Como la moto necesita al menos 2 partes funcionando, significa que dejará de funcionar cuando ya no cumpla esa condición. Es decir, cuando fallen 3 partes. Por lo tanto, el tiempo de falla de la moto será el momento en que falla la tercera parte.
+<p>
+  <p>
+Este proceso se puede repetir muchas veces, generando diferentes combinaciones de tiempos de vida para las partes. Cada vez obtendremos un tiempo distinto de falla de la moto.
+<p>
+  <p>
+Finalmente, calculamos el promedio de todos esos tiempos obtenidos. Ese promedio nos da una estimación del tiempo de vida útil de la moto.
+<p>
+  <p>
+En conclusión, usando números pseudoaleatorios podemos simular situaciones reales, como el funcionamiento de una moto, y estimar cuánto tiempo durará antes de fallar, sin necesidad de probarlo físicamente.
+<p>
+`;
+  }
+
+  if(seccion === "preguntasyre") {
+  contenedor.innerHTML = `
+    <h1>Preguntas y Respuestas</h1>
+
+    <div class="faq">
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Qué es la simulación?
+      </div>
+      <div class="respuesta">
+        Es una técnica para representar sistemas reales mediante modelos.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Para qué sirve?
+      </div>
+      <div class="respuesta">
+        Permite analizar escenarios sin riesgos.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Qué es Monte Carlo?
+      </div>
+      <div class="respuesta">
+        Método basado en números aleatorios para resolver problemas.
+      </div>
+
+    </div>
+    <div class="pregunta" onclick="toggle(this)">
+        ¿Qué son los números pseudoaleatorios?
+      </div>
+      <div class="respuesta">
+       Son números generados por algoritmos que imitan el comportamiento de números aleatorios reales.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Cuáles son las ventajas de la simulación?
+      </div>
+      <div class="respuesta">
+       Reduce riesgos, permite experimentar sin afectar la realidad, optimiza recursos y facilita la toma de decisiones.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Qué es la verificación en simulación?
+      </div>
+      <div class="respuesta">
+        Es el proceso de asegurar que el modelo está correctamente implementado sin errores.
+      </div>
+      <div class="pregunta" onclick="toggle(this)">
+       ¿Cuál es la importancia de la simulación en la ingeniería?
+      </div>
+      <div class="respuesta">
+      Permite analizar sistemas complejos, reducir riesgos, mejorar procesos y tomar decisiones sin afectar el sistema real.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿Qué es un sistema en simulación?
+      </div>
+      <div class="respuesta">
+       Es el conjunto de elementos que interactúan entre sí para cumplir una función dentro de un entorno determinado.
+      </div>
+
+      <div class="pregunta" onclick="toggle(this)">
+        ¿En qué áreas se utiliza la simulación?
+      </div>
+      <div class="respuesta">
+       Se utiliza en ingeniería, medicina, economía, logística, aviación, educación y muchas otras áreas.
+      </div>
+    </div>
+    </div>
+
+  `;
+}
+}
+
+</script>
+</body>
+</html>
